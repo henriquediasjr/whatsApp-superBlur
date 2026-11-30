@@ -9,17 +9,21 @@ html.wap-on.wap-names #main header [data-testid="conversation-info-header-conten
 html.wap-on.wap-names #main header [data-testid="conversation-header-avatar"],
 html.wap-on.wap-names #main [data-testid="author"],
 html.wap-on.wap-names [data-testid="drawer-right"] section:not(section section) > *,
-html.wap-on.wap-media #main [role="row"] :is(img[width], video, canvas) {
+html.wap-on.wap-names [data-testid="media-viewer-modal"] [data-testid="cell-frame-container"],
+html.wap-on.wap-media [data-testid~="media-canvas-img"],
+html.wap-on.wap-media #app :is(img:not([src^="data:"], [src*="static.whatsapp.net"]), video, canvas):not(#pane-side *, header *, [data-testid="drawer-right"] *) {
   filter: blur(var(--wap-blur));
   transition: filter 0.15s ease;
 }
 
 html.wap-on.wap-reveal.wap-messages #main [data-testid="msg-container"]:hover,
+html.wap-on.wap-reveal.wap-names [data-testid="media-viewer-modal"] [data-testid="cell-frame-container"]:hover,
+html.wap-on.wap-reveal.wap-media [data-testid~="media-canvas-img"]:hover,
 html.wap-on.wap-reveal:not(.wap-ultra).wap-chatlist #pane-side [role="row"]:hover [data-testid="cell-frame-secondary"],
 html.wap-on.wap-reveal:not(.wap-ultra).wap-names #pane-side [role="row"]:hover :is([data-testid="cell-frame-title"], img[width][alt=""]),
 html.wap-on.wap-reveal.wap-names [data-testid="drawer-right"] section:not(section section) > *:hover,
 html.wap-on.wap-reveal:not(.wap-ultra).wap-names #main [data-testid="msg-container"]:hover [data-testid="author"],
-html.wap-on.wap-reveal.wap-media #main [role="row"] :is(img[width], video, canvas):hover {
+html.wap-on.wap-reveal.wap-media #app :is(img:not([src^="data:"], [src*="static.whatsapp.net"]), video, canvas):not(#pane-side *, header *, [data-testid="drawer-right"] *):hover {
   filter: none;
 }
 
@@ -29,6 +33,11 @@ html.wap-on.wap-reveal.wap-ultra.wap-names #pane-side [data-testid="cell-frame-t
 html.wap-on.wap-reveal.wap-ultra.wap-names #pane-side img[width][alt=""]:hover,
 html.wap-on.wap-reveal.wap-ultra.wap-names #main [data-testid="author"]:hover {
   filter: none;
+}
+
+/* Imagem grande do visualizador: o raio absoluto parece mais fraco, então é ampliado */
+html.wap-on.wap-media [data-testid="media-viewer-modal"] [data-testid="media-image"] img:not(:hover) {
+  filter: blur(calc(var(--wap-blur) * 3));
 }
 
 html.wap-on.wap-blurred-window body {
