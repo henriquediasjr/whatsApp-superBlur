@@ -1,0 +1,53 @@
+{
+  "extName": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "extDescription": {
+    "message": "Размывает сообщения, медиа, имена и чаты в WhatsApp Web и показывает только то, на что вы наводите мышь."
+  },
+  "actionTitle": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "commandDesc": {
+    "message": "Включить/выключить режим приватности"
+  },
+  "popupTitle": {
+    "message": "Privacy Blur"
+  },
+  "optEnabled": {
+    "message": "Режим приватности"
+  },
+  "optMessages": {
+    "message": "Размывать сообщения"
+  },
+  "optMedia": {
+    "message": "Размывать фото и медиа"
+  },
+  "optCompose": {
+    "message": "Размывать то, что я пишу"
+  },
+  "optChatlist": {
+    "message": "Размывать список чатов"
+  },
+  "optNames": {
+    "message": "Размывать имена и контакты"
+  },
+  "optReveal": {
+    "message": "Показывать при наведении мыши"
+  },
+  "optUltra": {
+    "message": "Ультрастрогий режим (показывать только элемент под курсором)"
+  },
+  "optWindowBlur": {
+    "message": "Размывать всё при выходе из окна"
+  },
+  "optIntensity": {
+    "message": "Сила размытия"
+  },
+  "optComposeIntensity": {
+    "message": "Сила размытия вводимого текста"
+  },
+  "hint": {
+    "message": "Горячая клавиша: Alt+X"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "extName": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "extDescription": {
+    "message": "Floute les messages, médias, noms et discussions sur WhatsApp Web et ne révèle que ce que vous survolez."
+  },
+  "actionTitle": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "commandDesc": {
+    "message": "Activer/désactiver le mode confidentialité"
+  },
+  "popupTitle": {
+    "message": "Privacy Blur"
+  },
+  "optEnabled": {
+    "message": "Mode confidentialité"
+  },
+  "optMessages": {
+    "message": "Flouter les messages"
+  },
+  "optMedia": {
+    "message": "Flouter les photos et médias"
+  },
+  "optCompose": {
+    "message": "Flouter ce que j'écris"
+  },
+  "optChatlist": {
+    "message": "Flouter la liste des discussions"
+  },
+  "optNames": {
+    "message": "Flouter les noms et contacts"
+  },
+  "optReveal": {
+    "message": "Révéler au survol de la souris"
+  },
+  "optUltra": {
+    "message": "Mode ultra strict (révèle uniquement l'élément sous le curseur)"
+  },
+  "optWindowBlur": {
+    "message": "Tout flouter en quittant la fenêtre"
+  },
+  "optIntensity": {
+    "message": "Intensité"
+  },
+  "optComposeIntensity": {
+    "message": "Intensité de ce que j'écris"
+  },
+  "hint": {
+    "message": "Raccourci : Alt+X"
+  }
+}

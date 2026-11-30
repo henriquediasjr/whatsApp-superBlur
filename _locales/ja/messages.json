@@ -1,0 +1,53 @@
+{
+  "extName": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "extDescription": {
+    "message": "WhatsApp Web のメッセージ、メディア、名前、チャットをぼかし、マウスを重ねた部分だけを表示します。"
+  },
+  "actionTitle": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "commandDesc": {
+    "message": "プライバシーモードのオン/オフ"
+  },
+  "popupTitle": {
+    "message": "Privacy Blur"
+  },
+  "optEnabled": {
+    "message": "プライバシーモード"
+  },
+  "optMessages": {
+    "message": "メッセージをぼかす"
+  },
+  "optMedia": {
+    "message": "写真とメディアをぼかす"
+  },
+  "optCompose": {
+    "message": "入力中の内容をぼかす"
+  },
+  "optChatlist": {
+    "message": "チャット一覧をぼかす"
+  },
+  "optNames": {
+    "message": "名前と連絡先をぼかす"
+  },
+  "optReveal": {
+    "message": "マウスオーバーで表示"
+  },
+  "optUltra": {
+    "message": "ウルトラ厳格モード(カーソル下の項目のみ表示)"
+  },
+  "optWindowBlur": {
+    "message": "ウィンドウから離れたらすべてぼかす"
+  },
+  "optIntensity": {
+    "message": "ぼかしの強さ"
+  },
+  "optComposeIntensity": {
+    "message": "入力内容のぼかしの強さ"
+  },
+  "hint": {
+    "message": "ショートカット: Alt+X"
+  }
+}

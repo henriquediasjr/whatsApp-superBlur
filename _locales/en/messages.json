@@ -1,0 +1,53 @@
+{
+  "extName": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "extDescription": {
+    "message": "Blurs messages, media, names and chats on WhatsApp Web and reveals only what you point at."
+  },
+  "actionTitle": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "commandDesc": {
+    "message": "Turn privacy mode on/off"
+  },
+  "popupTitle": {
+    "message": "Privacy Blur"
+  },
+  "optEnabled": {
+    "message": "Privacy mode"
+  },
+  "optMessages": {
+    "message": "Blur messages"
+  },
+  "optMedia": {
+    "message": "Blur photos and media"
+  },
+  "optCompose": {
+    "message": "Blur what I type"
+  },
+  "optChatlist": {
+    "message": "Blur chat list"
+  },
+  "optNames": {
+    "message": "Blur names and contacts"
+  },
+  "optReveal": {
+    "message": "Reveal on mouse hover"
+  },
+  "optUltra": {
+    "message": "Ultra strict mode (reveal only the item under the cursor)"
+  },
+  "optWindowBlur": {
+    "message": "Blur everything when leaving the window"
+  },
+  "optIntensity": {
+    "message": "Intensity"
+  },
+  "optComposeIntensity": {
+    "message": "Intensity of what I type"
+  },
+  "hint": {
+    "message": "Shortcut: Alt+X"
+  }
+}

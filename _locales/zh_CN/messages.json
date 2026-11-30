@@ -1,0 +1,53 @@
+{
+  "extName": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "extDescription": {
+    "message": "模糊 WhatsApp Web 中的消息、媒体、姓名和聊天，仅显示鼠标指向的内容。"
+  },
+  "actionTitle": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "commandDesc": {
+    "message": "开启/关闭隐私模式"
+  },
+  "popupTitle": {
+    "message": "Privacy Blur"
+  },
+  "optEnabled": {
+    "message": "隐私模式"
+  },
+  "optMessages": {
+    "message": "模糊消息"
+  },
+  "optMedia": {
+    "message": "模糊照片和媒体"
+  },
+  "optCompose": {
+    "message": "模糊我输入的内容"
+  },
+  "optChatlist": {
+    "message": "模糊聊天列表"
+  },
+  "optNames": {
+    "message": "模糊姓名和联系人"
+  },
+  "optReveal": {
+    "message": "鼠标悬停时显示"
+  },
+  "optUltra": {
+    "message": "超严格模式（仅显示光标下的项目）"
+  },
+  "optWindowBlur": {
+    "message": "离开窗口时全部模糊"
+  },
+  "optIntensity": {
+    "message": "模糊强度"
+  },
+  "optComposeIntensity": {
+    "message": "输入内容的模糊强度"
+  },
+  "hint": {
+    "message": "快捷键：Alt+X"
+  }
+}

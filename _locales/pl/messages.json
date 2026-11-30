@@ -1,0 +1,53 @@
+{
+  "extName": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "extDescription": {
+    "message": "Rozmywa wiadomości, multimedia, nazwy i czaty w WhatsApp Web i pokazuje tylko to, na co wskażesz myszą."
+  },
+  "actionTitle": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "commandDesc": {
+    "message": "Włącz/wyłącz tryb prywatności"
+  },
+  "popupTitle": {
+    "message": "Privacy Blur"
+  },
+  "optEnabled": {
+    "message": "Tryb prywatności"
+  },
+  "optMessages": {
+    "message": "Rozmywaj wiadomości"
+  },
+  "optMedia": {
+    "message": "Rozmywaj zdjęcia i multimedia"
+  },
+  "optCompose": {
+    "message": "Rozmywaj to, co piszę"
+  },
+  "optChatlist": {
+    "message": "Rozmywaj listę czatów"
+  },
+  "optNames": {
+    "message": "Rozmywaj nazwy i kontakty"
+  },
+  "optReveal": {
+    "message": "Odkrywaj po najechaniu myszą"
+  },
+  "optUltra": {
+    "message": "Tryb ultra ścisły (odkrywa tylko element pod kursorem)"
+  },
+  "optWindowBlur": {
+    "message": "Rozmyj wszystko po opuszczeniu okna"
+  },
+  "optIntensity": {
+    "message": "Intensywność"
+  },
+  "optComposeIntensity": {
+    "message": "Intensywność tego, co piszę"
+  },
+  "hint": {
+    "message": "Skrót: Alt+X"
+  }
+}

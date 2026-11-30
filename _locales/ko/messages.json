@@ -1,0 +1,53 @@
+{
+  "extName": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "extDescription": {
+    "message": "WhatsApp Web의 메시지, 미디어, 이름, 채팅을 흐리게 처리하고 마우스를 올린 항목만 보여 줍니다."
+  },
+  "actionTitle": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "commandDesc": {
+    "message": "개인정보 보호 모드 켜기/끄기"
+  },
+  "popupTitle": {
+    "message": "Privacy Blur"
+  },
+  "optEnabled": {
+    "message": "개인정보 보호 모드"
+  },
+  "optMessages": {
+    "message": "메시지 흐리게"
+  },
+  "optMedia": {
+    "message": "사진 및 미디어 흐리게"
+  },
+  "optCompose": {
+    "message": "내가 입력하는 내용 흐리게"
+  },
+  "optChatlist": {
+    "message": "채팅 목록 흐리게"
+  },
+  "optNames": {
+    "message": "이름 및 연락처 흐리게"
+  },
+  "optReveal": {
+    "message": "마우스를 올리면 표시"
+  },
+  "optUltra": {
+    "message": "울트라 엄격 모드(커서 아래 항목만 표시)"
+  },
+  "optWindowBlur": {
+    "message": "창을 벗어나면 모두 흐리게"
+  },
+  "optIntensity": {
+    "message": "강도"
+  },
+  "optComposeIntensity": {
+    "message": "입력 내용 강도"
+  },
+  "hint": {
+    "message": "단축키: Alt+X"
+  }
+}

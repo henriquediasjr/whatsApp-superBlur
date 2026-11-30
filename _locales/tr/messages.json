@@ -1,0 +1,53 @@
+{
+  "extName": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "extDescription": {
+    "message": "WhatsApp Web'de mesajları, medyayı, isimleri ve sohbetleri bulanıklaştırır; yalnızca fareyle gösterdiğinizi açar."
+  },
+  "actionTitle": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "commandDesc": {
+    "message": "Gizlilik modunu aç/kapat"
+  },
+  "popupTitle": {
+    "message": "Privacy Blur"
+  },
+  "optEnabled": {
+    "message": "Gizlilik modu"
+  },
+  "optMessages": {
+    "message": "Mesajları bulanıklaştır"
+  },
+  "optMedia": {
+    "message": "Fotoğraf ve medyayı bulanıklaştır"
+  },
+  "optCompose": {
+    "message": "Yazdıklarımı bulanıklaştır"
+  },
+  "optChatlist": {
+    "message": "Sohbet listesini bulanıklaştır"
+  },
+  "optNames": {
+    "message": "İsim ve kişileri bulanıklaştır"
+  },
+  "optReveal": {
+    "message": "Fare üzerine gelince göster"
+  },
+  "optUltra": {
+    "message": "Ultra katı mod (yalnızca imlecin altındakini göster)"
+  },
+  "optWindowBlur": {
+    "message": "Pencereden çıkınca her şeyi bulanıklaştır"
+  },
+  "optIntensity": {
+    "message": "Yoğunluk"
+  },
+  "optComposeIntensity": {
+    "message": "Yazdıklarımın yoğunluğu"
+  },
+  "hint": {
+    "message": "Kısayol: Alt+X"
+  }
+}

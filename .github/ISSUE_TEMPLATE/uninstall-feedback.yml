@@ -1,0 +1,32 @@
+name: Feedback de desinstalação
+description: Conte por que você removeu a extensão Privacy Blur for WhatsApp Web
+title: "[Desinstalação] "
+labels: ["uninstall-feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Que pena ver você partir! Seu feedback ajuda a melhorar a extensão. Não inclua dados pessoais, nomes de contatos ou prints de conversas.
+  - type: dropdown
+    id: reason
+    attributes:
+      label: Qual o principal motivo da desinstalação?
+      options:
+        - Não funcionou / parou de funcionar
+        - Alguma parte da tela não ficou desfocada
+        - Atrapalhou o uso do WhatsApp Web
+        - Deixou o navegador lento
+        - Não preciso mais de privacidade
+        - Encontrei outra extensão melhor
+        - Outro
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Quer contar mais?
+      description: O que aconteceu ou o que faltou? Se algo parou de funcionar, descreva o que você viu.
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: O que faria você voltar a usar?

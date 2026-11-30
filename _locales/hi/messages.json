@@ -1,0 +1,53 @@
+{
+  "extName": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "extDescription": {
+    "message": "WhatsApp Web में संदेश, मीडिया, नाम और चैट को धुंधला करता है और माउस ले जाने पर ही दिखाता है।"
+  },
+  "actionTitle": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "commandDesc": {
+    "message": "गोपनीयता मोड चालू/बंद करें"
+  },
+  "popupTitle": {
+    "message": "Privacy Blur"
+  },
+  "optEnabled": {
+    "message": "गोपनीयता मोड"
+  },
+  "optMessages": {
+    "message": "संदेश धुंधले करें"
+  },
+  "optMedia": {
+    "message": "फ़ोटो और मीडिया धुंधले करें"
+  },
+  "optCompose": {
+    "message": "मैं जो लिखता हूँ उसे धुंधला करें"
+  },
+  "optChatlist": {
+    "message": "चैट सूची धुंधली करें"
+  },
+  "optNames": {
+    "message": "नाम और संपर्क धुंधले करें"
+  },
+  "optReveal": {
+    "message": "माउस ले जाने पर दिखाएँ"
+  },
+  "optUltra": {
+    "message": "अल्ट्रा सख़्त मोड (केवल कर्सर के नीचे का आइटम दिखाएँ)"
+  },
+  "optWindowBlur": {
+    "message": "विंडो छोड़ने पर सब कुछ धुंधला करें"
+  },
+  "optIntensity": {
+    "message": "तीव्रता"
+  },
+  "optComposeIntensity": {
+    "message": "मेरे लिखे की तीव्रता"
+  },
+  "hint": {
+    "message": "शॉर्टकट: Alt+X"
+  }
+}

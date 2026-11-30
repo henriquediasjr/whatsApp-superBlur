@@ -1,0 +1,53 @@
+{
+  "extName": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "extDescription": {
+    "message": "Desfoca mensagens, mídias, nomes e conversas no WhatsApp Web e revela só o que você aponta com o mouse."
+  },
+  "actionTitle": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "commandDesc": {
+    "message": "Ativar/desativar o modo privacidade"
+  },
+  "popupTitle": {
+    "message": "Privacy Blur"
+  },
+  "optEnabled": {
+    "message": "Modo privacidade"
+  },
+  "optMessages": {
+    "message": "Desfocar mensagens"
+  },
+  "optMedia": {
+    "message": "Desfocar fotos e mídias"
+  },
+  "optCompose": {
+    "message": "Desfocar o que eu escrevo"
+  },
+  "optChatlist": {
+    "message": "Desfocar lista de conversas"
+  },
+  "optNames": {
+    "message": "Desfocar nomes e contatos"
+  },
+  "optReveal": {
+    "message": "Revelar ao passar o mouse"
+  },
+  "optUltra": {
+    "message": "Modo ultra restrito (revela só o item sob o mouse)"
+  },
+  "optWindowBlur": {
+    "message": "Desfocar tudo ao sair da janela"
+  },
+  "optIntensity": {
+    "message": "Intensidade"
+  },
+  "optComposeIntensity": {
+    "message": "Intensidade do que eu escrevo"
+  },
+  "hint": {
+    "message": "Atalho: Alt+X"
+  }
+}

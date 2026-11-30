@@ -1,0 +1,53 @@
+{
+  "extName": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "extDescription": {
+    "message": "เบลอข้อความ สื่อ ชื่อ และแชตบน WhatsApp Web และแสดงเฉพาะส่วนที่คุณเลื่อนเมาส์ไปชี้"
+  },
+  "actionTitle": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "commandDesc": {
+    "message": "เปิด/ปิดโหมดความเป็นส่วนตัว"
+  },
+  "popupTitle": {
+    "message": "Privacy Blur"
+  },
+  "optEnabled": {
+    "message": "โหมดความเป็นส่วนตัว"
+  },
+  "optMessages": {
+    "message": "เบลอข้อความ"
+  },
+  "optMedia": {
+    "message": "เบลอรูปภาพและสื่อ"
+  },
+  "optCompose": {
+    "message": "เบลอสิ่งที่ฉันพิมพ์"
+  },
+  "optChatlist": {
+    "message": "เบลอรายการแชต"
+  },
+  "optNames": {
+    "message": "เบลอชื่อและรายชื่อติดต่อ"
+  },
+  "optReveal": {
+    "message": "แสดงเมื่อเลื่อนเมาส์ไปชี้"
+  },
+  "optUltra": {
+    "message": "โหมดเข้มงวดสูงสุด (แสดงเฉพาะรายการใต้เคอร์เซอร์)"
+  },
+  "optWindowBlur": {
+    "message": "เบลอทั้งหมดเมื่อออกจากหน้าต่าง"
+  },
+  "optIntensity": {
+    "message": "ความเข้ม"
+  },
+  "optComposeIntensity": {
+    "message": "ความเข้มของสิ่งที่ฉันพิมพ์"
+  },
+  "hint": {
+    "message": "ทางลัด: Alt+X"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "extName": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "extDescription": {
+    "message": "Difumina mensajes, archivos, nombres y chats en WhatsApp Web y revela solo lo que señalas con el ratón."
+  },
+  "actionTitle": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "commandDesc": {
+    "message": "Activar/desactivar el modo privacidad"
+  },
+  "popupTitle": {
+    "message": "Privacy Blur"
+  },
+  "optEnabled": {
+    "message": "Modo privacidad"
+  },
+  "optMessages": {
+    "message": "Difuminar mensajes"
+  },
+  "optMedia": {
+    "message": "Difuminar fotos y archivos"
+  },
+  "optCompose": {
+    "message": "Difuminar lo que escribo"
+  },
+  "optChatlist": {
+    "message": "Difuminar la lista de chats"
+  },
+  "optNames": {
+    "message": "Difuminar nombres y contactos"
+  },
+  "optReveal": {
+    "message": "Revelar al pasar el ratón"
+  },
+  "optUltra": {
+    "message": "Modo ultra estricto (revela solo el elemento bajo el cursor)"
+  },
+  "optWindowBlur": {
+    "message": "Difuminar todo al salir de la ventana"
+  },
+  "optIntensity": {
+    "message": "Intensidad"
+  },
+  "optComposeIntensity": {
+    "message": "Intensidad de lo que escribo"
+  },
+  "hint": {
+    "message": "Atajo: Alt+X"
+  }
+}

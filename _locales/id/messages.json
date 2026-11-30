@@ -1,0 +1,53 @@
+{
+  "extName": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "extDescription": {
+    "message": "Mengaburkan pesan, media, nama, dan obrolan di WhatsApp Web dan hanya menampilkan yang Anda arahkan dengan mouse."
+  },
+  "actionTitle": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "commandDesc": {
+    "message": "Aktifkan/nonaktifkan mode privasi"
+  },
+  "popupTitle": {
+    "message": "Privacy Blur"
+  },
+  "optEnabled": {
+    "message": "Mode privasi"
+  },
+  "optMessages": {
+    "message": "Buramkan pesan"
+  },
+  "optMedia": {
+    "message": "Buramkan foto dan media"
+  },
+  "optCompose": {
+    "message": "Buramkan yang saya ketik"
+  },
+  "optChatlist": {
+    "message": "Buramkan daftar obrolan"
+  },
+  "optNames": {
+    "message": "Buramkan nama dan kontak"
+  },
+  "optReveal": {
+    "message": "Tampilkan saat kursor diarahkan"
+  },
+  "optUltra": {
+    "message": "Mode ultra ketat (tampilkan hanya item di bawah kursor)"
+  },
+  "optWindowBlur": {
+    "message": "Buramkan semuanya saat keluar dari jendela"
+  },
+  "optIntensity": {
+    "message": "Intensitas"
+  },
+  "optComposeIntensity": {
+    "message": "Intensitas yang saya ketik"
+  },
+  "hint": {
+    "message": "Pintasan: Alt+X"
+  }
+}

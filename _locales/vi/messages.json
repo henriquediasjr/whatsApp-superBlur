@@ -1,0 +1,53 @@
+{
+  "extName": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "extDescription": {
+    "message": "Làm mờ tin nhắn, phương tiện, tên và cuộc trò chuyện trên WhatsApp Web, chỉ hiện nội dung bạn trỏ chuột vào."
+  },
+  "actionTitle": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "commandDesc": {
+    "message": "Bật/tắt chế độ riêng tư"
+  },
+  "popupTitle": {
+    "message": "Privacy Blur"
+  },
+  "optEnabled": {
+    "message": "Chế độ riêng tư"
+  },
+  "optMessages": {
+    "message": "Làm mờ tin nhắn"
+  },
+  "optMedia": {
+    "message": "Làm mờ ảnh và phương tiện"
+  },
+  "optCompose": {
+    "message": "Làm mờ nội dung tôi nhập"
+  },
+  "optChatlist": {
+    "message": "Làm mờ danh sách trò chuyện"
+  },
+  "optNames": {
+    "message": "Làm mờ tên và danh bạ"
+  },
+  "optReveal": {
+    "message": "Hiện khi rê chuột"
+  },
+  "optUltra": {
+    "message": "Chế độ siêu nghiêm ngặt (chỉ hiện mục dưới con trỏ)"
+  },
+  "optWindowBlur": {
+    "message": "Làm mờ tất cả khi rời cửa sổ"
+  },
+  "optIntensity": {
+    "message": "Cường độ"
+  },
+  "optComposeIntensity": {
+    "message": "Cường độ nội dung tôi nhập"
+  },
+  "hint": {
+    "message": "Phím tắt: Alt+X"
+  }
+}

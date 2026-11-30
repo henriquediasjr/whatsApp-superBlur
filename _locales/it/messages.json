@@ -1,0 +1,53 @@
+{
+  "extName": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "extDescription": {
+    "message": "Sfoca messaggi, media, nomi e chat su WhatsApp Web e mostra solo ciò che indichi con il mouse."
+  },
+  "actionTitle": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "commandDesc": {
+    "message": "Attiva/disattiva la modalità privacy"
+  },
+  "popupTitle": {
+    "message": "Privacy Blur"
+  },
+  "optEnabled": {
+    "message": "Modalità privacy"
+  },
+  "optMessages": {
+    "message": "Sfoca i messaggi"
+  },
+  "optMedia": {
+    "message": "Sfoca foto e media"
+  },
+  "optCompose": {
+    "message": "Sfoca ciò che scrivo"
+  },
+  "optChatlist": {
+    "message": "Sfoca l'elenco delle chat"
+  },
+  "optNames": {
+    "message": "Sfoca nomi e contatti"
+  },
+  "optReveal": {
+    "message": "Mostra al passaggio del mouse"
+  },
+  "optUltra": {
+    "message": "Modalità ultra restrittiva (mostra solo l'elemento sotto il cursore)"
+  },
+  "optWindowBlur": {
+    "message": "Sfoca tutto quando esci dalla finestra"
+  },
+  "optIntensity": {
+    "message": "Intensità"
+  },
+  "optComposeIntensity": {
+    "message": "Intensità di ciò che scrivo"
+  },
+  "hint": {
+    "message": "Scorciatoia: Alt+X"
+  }
+}

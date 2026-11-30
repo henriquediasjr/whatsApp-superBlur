@@ -1,0 +1,53 @@
+{
+  "extName": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "extDescription": {
+    "message": "Verwischt Nachrichten, Medien, Namen und Chats in WhatsApp Web und zeigt nur, worauf du mit der Maus zeigst."
+  },
+  "actionTitle": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "commandDesc": {
+    "message": "Datenschutzmodus ein-/ausschalten"
+  },
+  "popupTitle": {
+    "message": "Privacy Blur"
+  },
+  "optEnabled": {
+    "message": "Datenschutzmodus"
+  },
+  "optMessages": {
+    "message": "Nachrichten verwischen"
+  },
+  "optMedia": {
+    "message": "Fotos und Medien verwischen"
+  },
+  "optCompose": {
+    "message": "Meine Eingabe verwischen"
+  },
+  "optChatlist": {
+    "message": "Chatliste verwischen"
+  },
+  "optNames": {
+    "message": "Namen und Kontakte verwischen"
+  },
+  "optReveal": {
+    "message": "Beim Darüberfahren anzeigen"
+  },
+  "optUltra": {
+    "message": "Ultra-strenger Modus (nur das Element unter dem Cursor zeigen)"
+  },
+  "optWindowBlur": {
+    "message": "Alles verwischen, wenn das Fenster verlassen wird"
+  },
+  "optIntensity": {
+    "message": "Stärke"
+  },
+  "optComposeIntensity": {
+    "message": "Stärke der Eingabe"
+  },
+  "hint": {
+    "message": "Tastenkürzel: Alt+X"
+  }
+}

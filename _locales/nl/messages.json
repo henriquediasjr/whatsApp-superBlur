@@ -1,0 +1,53 @@
+{
+  "extName": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "extDescription": {
+    "message": "Vervaagt berichten, media, namen en chats in WhatsApp Web en toont alleen wat je met de muis aanwijst."
+  },
+  "actionTitle": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "commandDesc": {
+    "message": "Privacymodus aan/uit"
+  },
+  "popupTitle": {
+    "message": "Privacy Blur"
+  },
+  "optEnabled": {
+    "message": "Privacymodus"
+  },
+  "optMessages": {
+    "message": "Berichten vervagen"
+  },
+  "optMedia": {
+    "message": "Foto's en media vervagen"
+  },
+  "optCompose": {
+    "message": "Wat ik typ vervagen"
+  },
+  "optChatlist": {
+    "message": "Chatlijst vervagen"
+  },
+  "optNames": {
+    "message": "Namen en contacten vervagen"
+  },
+  "optReveal": {
+    "message": "Tonen bij muisaanwijzing"
+  },
+  "optUltra": {
+    "message": "Ultrastrikte modus (toon alleen het item onder de cursor)"
+  },
+  "optWindowBlur": {
+    "message": "Alles vervagen bij het verlaten van het venster"
+  },
+  "optIntensity": {
+    "message": "Intensiteit"
+  },
+  "optComposeIntensity": {
+    "message": "Intensiteit van wat ik typ"
+  },
+  "hint": {
+    "message": "Sneltoets: Alt+X"
+  }
+}

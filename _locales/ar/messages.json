@@ -1,0 +1,53 @@
+{
+  "extName": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "extDescription": {
+    "message": "يطمس الرسائل والوسائط والأسماء والمحادثات في واتساب ويب ويُظهر فقط ما تشير إليه بالماوس."
+  },
+  "actionTitle": {
+    "message": "Privacy Blur for WhatsApp Web"
+  },
+  "commandDesc": {
+    "message": "تشغيل/إيقاف وضع الخصوصية"
+  },
+  "popupTitle": {
+    "message": "Privacy Blur"
+  },
+  "optEnabled": {
+    "message": "وضع الخصوصية"
+  },
+  "optMessages": {
+    "message": "طمس الرسائل"
+  },
+  "optMedia": {
+    "message": "طمس الصور والوسائط"
+  },
+  "optCompose": {
+    "message": "طمس ما أكتبه"
+  },
+  "optChatlist": {
+    "message": "طمس قائمة المحادثات"
+  },
+  "optNames": {
+    "message": "طمس الأسماء وجهات الاتصال"
+  },
+  "optReveal": {
+    "message": "الإظهار عند تمرير الماوس"
+  },
+  "optUltra": {
+    "message": "الوضع الصارم للغاية (إظهار العنصر تحت المؤشر فقط)"
+  },
+  "optWindowBlur": {
+    "message": "طمس كل شيء عند مغادرة النافذة"
+  },
+  "optIntensity": {
+    "message": "الشدة"
+  },
+  "optComposeIntensity": {
+    "message": "شدة ما أكتبه"
+  },
+  "hint": {
+    "message": "الاختصار: Alt+X"
+  }
+}

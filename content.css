@@ -16,6 +16,8 @@ html.wap-on.wap-media #app :is(img:not([src^="data:"], [src*="static.whatsapp.ne
   transition: filter 0.15s ease;
 }
 
+html.wap-on.wap-reveal.wap-names #main header [data-testid="conversation-info-header-content"]:hover,
+html.wap-on.wap-reveal.wap-names #main header [data-testid="conversation-header-avatar"]:hover,
 html.wap-on.wap-reveal.wap-messages #main [data-testid="msg-container"]:hover,
 html.wap-on.wap-reveal.wap-names [data-testid="media-viewer-modal"] [data-testid="cell-frame-container"]:hover,
 html.wap-on.wap-reveal.wap-media [data-testid~="media-canvas-img"]:hover,
@@ -38,6 +40,10 @@ html.wap-on.wap-reveal.wap-ultra.wap-names #main [data-testid="author"]:hover {
 /* Imagem grande do visualizador: o raio absoluto parece mais fraco, então é ampliado */
 html.wap-on.wap-media [data-testid="media-viewer-modal"] [data-testid="media-image"] img:not(:hover) {
   filter: blur(calc(var(--wap-blur) * 3));
+}
+
+html.wap-on.wap-compose #main [data-testid="conversation-compose-box-input"] {
+  filter: blur(var(--wap-blur-compose, var(--wap-blur)));
 }
 
 html.wap-on.wap-blurred-window body {

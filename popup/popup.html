@@ -2,25 +2,29 @@
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
-  <title>Privacidade WhatsApp</title>
+  <title>Privacy Blur</title>
   <link rel="stylesheet" href="popup.css">
 </head>
 <body>
-  <h1>Privacidade WhatsApp</h1>
-  <label class="main"><input type="checkbox" data-key="enabled"> Modo privacidade</label>
+  <h1 data-i18n="popupTitle">Privacy Blur</h1>
+  <label class="main"><input type="checkbox" data-key="enabled"> <span data-i18n="optEnabled"></span></label>
   <fieldset>
-    <label><input type="checkbox" data-key="messages"> Desfocar mensagens</label>
-    <label><input type="checkbox" data-key="media"> Desfocar fotos e mídias</label>
-    <label><input type="checkbox" data-key="chatlist"> Desfocar lista de conversas</label>
-    <label><input type="checkbox" data-key="names"> Desfocar nomes e contatos</label>
-    <label><input type="checkbox" data-key="reveal"> Revelar ao passar o mouse</label>
-    <label><input type="checkbox" data-key="ultra"> Modo ultra restrito (revela só o item sob o mouse)</label>
-    <label><input type="checkbox" data-key="blurOnWindowBlur"> Desfocar tudo ao sair da janela</label>
+    <label><input type="checkbox" data-key="messages"> <span data-i18n="optMessages"></span></label>
+    <label><input type="checkbox" data-key="media"> <span data-i18n="optMedia"></span></label>
+    <label><input type="checkbox" data-key="compose"> <span data-i18n="optCompose"></span></label>
+    <label><input type="checkbox" data-key="chatlist"> <span data-i18n="optChatlist"></span></label>
+    <label><input type="checkbox" data-key="names"> <span data-i18n="optNames"></span></label>
+    <label><input type="checkbox" data-key="reveal"> <span data-i18n="optReveal"></span></label>
+    <label><input type="checkbox" data-key="ultra"> <span data-i18n="optUltra"></span></label>
+    <label><input type="checkbox" data-key="blurOnWindowBlur"> <span data-i18n="optWindowBlur"></span></label>
   </fieldset>
-  <label class="range">Intensidade
+  <label class="range"><span data-i18n="optIntensity"></span>
     <input type="range" min="2" max="40" data-key="intensity">
   </label>
-  <p class="hint">Atalho: Alt+X</p>
+  <label class="range"><span data-i18n="optComposeIntensity"></span>
+    <input type="range" min="2" max="40" data-key="composeIntensity">
+  </label>
+  <p class="hint" data-i18n="hint"></p>
   <script src="popup.js"></script>
 </body>
 </html>
