@@ -1,0 +1,36 @@
+@property --wap-blur { syntax: "<length>"; inherits: true; initial-value: 8px; }
+
+/* Seletores baseados em data-testid, mais estáveis que classes geradas */
+html.wap-on.wap-messages #main [data-testid="msg-container"],
+html.wap-on.wap-chatlist #pane-side [data-testid="cell-frame-secondary"],
+html.wap-on.wap-names #pane-side [data-testid="cell-frame-title"],
+html.wap-on.wap-names #pane-side img[width][alt=""],
+html.wap-on.wap-names #main header [data-testid="conversation-info-header-content"],
+html.wap-on.wap-names #main header [data-testid="conversation-header-avatar"],
+html.wap-on.wap-names #main [data-testid="author"],
+html.wap-on.wap-names [data-testid="drawer-right"] section > *,
+html.wap-on.wap-media #main [role="row"] :is(img[width], video, canvas) {
+  filter: blur(var(--wap-blur));
+  transition: filter 0.15s ease;
+}
+
+html.wap-on.wap-reveal.wap-messages #main [data-testid="msg-container"]:hover,
+html.wap-on.wap-reveal:not(.wap-ultra).wap-chatlist #pane-side [role="row"]:hover [data-testid="cell-frame-secondary"],
+html.wap-on.wap-reveal:not(.wap-ultra).wap-names #pane-side [role="row"]:hover :is([data-testid="cell-frame-title"], img[width][alt=""]),
+html.wap-on.wap-reveal:not(.wap-ultra) [data-testid="drawer-right"] section > *:hover,
+html.wap-on.wap-reveal:not(.wap-ultra).wap-names #main [data-testid="msg-container"]:hover [data-testid="author"],
+html.wap-on.wap-reveal.wap-media #main [role="row"] :is(img[width], video, canvas):hover {
+  filter: none;
+}
+
+/* Modo ultra restrito: revela só o elemento exato sob o cursor */
+html.wap-on.wap-reveal.wap-ultra.wap-chatlist #pane-side [data-testid="cell-frame-secondary"]:hover,
+html.wap-on.wap-reveal.wap-ultra.wap-names #pane-side [data-testid="cell-frame-title"]:hover,
+html.wap-on.wap-reveal.wap-ultra.wap-names #pane-side img[width][alt=""]:hover,
+html.wap-on.wap-reveal.wap-ultra.wap-names #main [data-testid="author"]:hover {
+  filter: none;
+}
+
+html.wap-on.wap-blurred-window body {
+  filter: blur(calc(var(--wap-blur) * 2));
+}

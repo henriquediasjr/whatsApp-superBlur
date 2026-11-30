@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Privacidade WhatsApp</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h1>Privacidade WhatsApp</h1>
+  <label class="main"><input type="checkbox" data-key="enabled"> Modo privacidade</label>
+  <fieldset>
+    <label><input type="checkbox" data-key="messages"> Desfocar mensagens</label>
+    <label><input type="checkbox" data-key="media"> Desfocar fotos e mídias</label>
+    <label><input type="checkbox" data-key="chatlist"> Desfocar lista de conversas</label>
+    <label><input type="checkbox" data-key="names"> Desfocar nomes e contatos</label>
+    <label><input type="checkbox" data-key="reveal"> Revelar ao passar o mouse</label>
+    <label><input type="checkbox" data-key="ultra"> Modo ultra restrito (revela só o item sob o mouse)</label>
+    <label><input type="checkbox" data-key="blurOnWindowBlur"> Desfocar tudo ao sair da janela</label>
+  </fieldset>
+  <label class="range">Intensidade
+    <input type="range" min="2" max="20" data-key="intensity">
+  </label>
+  <p class="hint">Atalho: Alt+X</p>
+  <script src="popup.js"></script>
+</body>
+</html>
